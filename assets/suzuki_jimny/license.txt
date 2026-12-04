@@ -1,0 +1,11 @@
+Model Information:
+* title:	SUZUKI JIMNY
+* source:	https://sketchfab.com/3d-models/suzuki-jimny-942987d14be64808ad8dce51ad527c7c
+* author:	inƨane (https://sketchfab.com/NEYCER)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "SUZUKI JIMNY" (https://sketchfab.com/3d-models/suzuki-jimny-942987d14be64808ad8dce51ad527c7c) by inƨane (https://sketchfab.com/NEYCER) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
